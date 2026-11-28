@@ -24,3 +24,14 @@ print("--- Exercise 4 ---")
 big_south = df[(df["region"] == "South") & (df["revenue"] > 1000)]
 print("Big South Count:", len(big_south))
 print(big_south.head())
+
+#Exercise 5
+print("--- Exercise 5 ---")
+df["per_unit"] = df["revenue"] / df["quantity"]
+print(df.head())
+print("Mean per unit price: ", df["per_unit"].mean())
+
+#Exercise 6
+print("--- Exercise 6 ---")
+print(df["region"].unique())
+print(df["region"].value_counts())
