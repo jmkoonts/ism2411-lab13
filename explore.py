@@ -1,3 +1,8 @@
+#Reflection Questions:
+#1. A boolean filter tests a if something is either true or false on every row and will only keep the rows that are true
+#2. The diference between the one bracket and the two brackets is the single brackets pass a string and return a 1D series while the double pass  a list and return a 2d dataframe. This matters when you need dataframe methods and want to keep the structure of the dataframe.
+#3. Pandas is better than excel because they can reproduce results faster and more predictably. They can run thousands of rows of data without manual clicking or accidental edits.
+
 import pandas as pd
 
 print("--- Exercise 1 ---")
@@ -43,6 +48,5 @@ print("Subset shape:", subset.shape)
 print(subset.head())
 
 #Exercise 8 
-print("--- Exercise 8 ---")
 df.to_csv("data/explored.csv", index=False)
 print("\n--- Exercise 8: Saved data, explored.csv ---")
